@@ -1,0 +1,18 @@
+OOP Concept	Where Used
+Encapsulation-- 	Private data members in Customer and Account with getters/setters.
+
+Inheritance--	SavingsAccount, CurrentAccount, and FixedDepositAccount extend Account.
+
+Abstraction--	Account is an abstract class and calculateInterest() is abstract.
+
+Polymorphism--	An Account reference points to different subclass objects, invoking overridden methods at runtime.
+
+Method Overloading--	Multiple deposit() methods with different parameter lists.
+
+Method Overriding--	Each account type provides its own withdraw() and calculateInterest() implementation.
+
+Interfaces--	BankOperations defines common banking operations implemented by Account.
+
+toString()--	Overridden to display account details.
+
+final Keyword--	Can be used for constants such as final double MIN_BALANCE = 1000;.
